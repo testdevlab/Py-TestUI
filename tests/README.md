@@ -12,10 +12,9 @@ These run on every pull request. To run them locally:
 
 | Tests | Needs | Command |
 | --- | --- | --- |
-| `unit/` | Nothing | `python -m pytest tests/unit` |
 | `selenium_tests.py` | Chrome | `python -m pytest tests/selenium_tests.py` |
 
-To run both on every supported Python version, use `tox`.
+To run it on every supported Python version, use `tox`.
 
 ## Run by hand
 

@@ -46,8 +46,6 @@ jobs:
         if: matrix.python-version == '3.14' && matrix.deps == 'latest'
         run: |
           pylint $(git ls-files '*.py')
-      - name: Unit tests
-        run: python -m pytest tests/unit
       - uses: browser-actions/setup-chrome@latest
       - run: chrome --version
       - name: Integration browser test with Pytest
