@@ -1,6 +1,6 @@
 # dev
 pylint==4.1.2
-black==26.10.0
+black==26.10.1
 build==1.6.1
 
 # lib
